@@ -1,0 +1,4 @@
+interface:
+  display_name: A-Share Financial Analyzer
+  short_description: Collect沪深A股 filings, update a local database, build Excel tables, and write buy-side style analysis.
+  accent_color: '#1f5eff'
